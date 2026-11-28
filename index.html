@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>FREEKEY DELTA — Инструкции и гайды</title>
+  <meta name="description" content="Инструкции и полезные гайды FREEKEY DELTA.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171717;
+      --muted: #737373;
+      --line: #e8e8e8;
+      --soft: #f7f7f7;
+      --accent: #229ed9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(920px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .top-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #555;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .top-link:hover { color: var(--accent); }
+    .telegram-icon { width: 21px; height: 21px; display: block; }
+    .hero { padding: 66px 0 34px; }
+    .eyebrow {
+      display: inline-block;
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 650;
+      letter-spacing: .3px;
+    }
+    h1 {
+      margin: 17px 0 10px;
+      font-size: clamp(34px, 7vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+    }
+    .hero p { margin: 0; color: var(--muted); font-size: 16px; max-width: 580px; }
+    .section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    h2 { margin: 0; font-size: 20px; letter-spacing: -.4px; }
+    .count { color: var(--muted); font-size: 13px; }
+    .guide-card { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .guide-head { display: flex; align-items: center; gap: 13px; padding: 20px 22px; background: #fff; }
+    .number {
+      width: 38px; height: 38px; flex: 0 0 38px; border-radius: 11px;
+      display: grid; place-items: center; background: #f1f8fb; color: var(--accent);
+      font-weight: 800;
+    }
+    .guide-title { flex: 1; min-width: 0; }
+    .guide-title strong { display: block; font-size: 16px; }
+    .guide-title small { color: var(--muted); font-size: 13px; }
+    .bot-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px; border-radius: 12px; background: #eaf7fd;
+      color: var(--accent); text-decoration: none; flex: 0 0 42px;
+      transition: transform .2s, background .2s;
+    }
+    .bot-link:hover { transform: translateY(-2px); background: #d9f0fb; }
+    .steps { border-top: 1px solid var(--line); padding: 8px 22px 18px; }
+    .step { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 13px 0; }
+    .step + .step { border-top: 1px solid #f1f1f1; }
+    .step-num {
+      width: 26px; height: 26px; display: grid; place-items: center;
+      border-radius: 8px; background: var(--soft); color: #555; font-size: 12px; font-weight: 750;
+    }
+    .step p { margin: 0; color: #454545; font-size: 14px; }
+    .step a { color: var(--accent); font-weight: 650; text-decoration: none; }
+    .step a:hover { text-decoration: underline; }
+    .empty { display: none; padding: 28px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 14px; }
+    footer { margin-top: 70px; border-top: 1px solid var(--line); padding: 23px 0 30px; color: #999; font-size: 12px; text-align: center; }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 28px, 920px); }
+      header { height: 66px; }
+      .brand { font-size: 17px; }
+      .top-link span { display: none; }
+      .hero { padding-top: 48px; }
+      .guide-head { padding: 16px; gap: 10px; }
+      .steps { padding: 6px 16px 14px; }
+      .guide-title strong { font-size: 14px; }
+      .guide-title small { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#" aria-label="FREEKEY DELTA — главная">FREEKEY <span>DELTA</span></a>
+    <a class="top-link" href="https://t.me/WorldScripts_bot" target="_blank" rel="noopener noreferrer" aria-label="Открыть Telegram-бота">
+      <svg class="telegram-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 4.3 18.5 20c-.2 1.1-.8 1.4-1.6.9l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 14.3l-4.4-1.4c-1-.3-1-1 .2-1.5L20.1 4c.8-.3 1.8.2 1.6.3Z"/></svg>
+      <span>Telegram</span>
+    </a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">ИНСТРУКЦИИ И РУКОВОДСТВА</span>
+      <h1>FREEKEY DELTA</h1>
+      <p>Понятные инструкции и полезные гайды.</p>
+    </section>
+
+    <section aria-labelledby="guides-title">
+      <div class="section-heading">
+        <h2 id="guides-title">Инструкции</h2>
+        <span class="count">1 материал</span>
+      </div>
+
+      <article class="guide-card" id="delta-guide" data-search="delta ключ получить бот telegram подписаться каналы">
+        <div class="guide-head">
+          <div class="number">01</div>
+          <div class="guide-title">
+            <strong>Как получить ключ Delta</strong>
+            <small>Пошаговая инструкция</small>
+          </div>
+          <a class="bot-link" href="https://t.me/WorldScripts_bot" target="_blank" rel="noopener noreferrer" aria-label="Открыть Telegram-бота WorldScripts">
+            <svg class="telegram-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 4.3 18.5 20c-.2 1.1-.8 1.4-1.6.9l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.1 14.3l-4.4-1.4c-1-.3-1-1 .2-1.5L20.1 4c.8-.3 1.8.2 1.6.3Z"/></svg>
+          </a>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <p>Откройте Telegram-бота <a href="https://t.me/WorldScripts_bot" target="_blank" rel="noopener noreferrer">@WorldScripts_bot</a> и отправьте ему ссылку для получения ключа Delta.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <p>Подпишитесь на все Telegram-каналы, которые укажет бот.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <p>После выполнения условий бот отправит вам ссылку на готовый ключ.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 FREEKEY DELTA. Все права защищены.</footer>
+</body>
+</html>
